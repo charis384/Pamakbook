@@ -1,0 +1,13 @@
+# Compiled class files
+bin/
+*.class
+
+# Eclipse metadata (keep .project/.classpath, ignore local settings noise)
+.settings/org.eclipse.core.resources.prefs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
